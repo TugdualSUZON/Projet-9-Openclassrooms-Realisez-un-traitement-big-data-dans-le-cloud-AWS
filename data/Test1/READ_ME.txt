@@ -1,0 +1,1 @@
+Sélection d'un sous ensemble de fruits pour tester l'embeding des images. 100 images pour trois fruits donc en tous 300 images a traiter
