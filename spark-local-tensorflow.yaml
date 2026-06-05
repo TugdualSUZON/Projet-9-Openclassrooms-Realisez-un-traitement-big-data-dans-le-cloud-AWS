@@ -1,4 +1,4 @@
-name: spark-local
+name: spark-local-tensofloww
 channels:
   - conda-forge
   - https://conda.anaconda.org/conda-forge
